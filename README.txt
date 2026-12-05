@@ -21,3 +21,4 @@ https://lightshade.cloud
 https://scratch.mit.edu
 https://ual.beltfrog.com
 https://db.c94.workers.dev/app
+https://db.c94.workers.dev/sfx-admin
