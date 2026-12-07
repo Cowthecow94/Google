@@ -8,17 +8,13 @@ https://gmail.com
 https://crazygames.com
 https://dash.cloudflare.com
 Recommended by people:
-https://youraislopbores.me
-https://humanornot.io
-https://humanornot.so
+https://aifreeforever.com
 https://discord.com
 https://console.firebase.google.com/
 https://aistudio.google.com/
 https://Gemini.google.com
-https://c.ai
 https://amongus-online.net/game/amongus
 https://lightshade.cloud
 https://scratch.mit.edu
-https://ual.beltfrog.com
 https://db.c94.workers.dev/app
 https://db.c94.workers.dev/sfx-admin
