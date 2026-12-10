@@ -19,4 +19,4 @@ https://scratch.mit.edu
 https://db.c94.workers.dev/app
 https://db.c94.workers.dev/game/source
 https://db.c94.workers.dev/game/upload
-https://db.c94.workers.dev/game/source?mp=1
+https://db.c94.workers.dev/game/play
