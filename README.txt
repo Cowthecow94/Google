@@ -17,6 +17,5 @@ https://amongus-online.net/game/amongus
 https://lightshade.cloud
 https://scratch.mit.edu
 https://db.c94.workers.dev/app
-https://db.c94.workers.dev/game/source
-https://db.c94.workers.dev/game/upload
 https://db.c94.workers.dev/game/play
+https://mp3-convert.c94.workers.dev
